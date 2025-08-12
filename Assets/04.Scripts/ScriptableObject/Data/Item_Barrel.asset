@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 911eb7b248c294a909cbb31b0f6b94aa, type: 3}
+  m_Name: Item_Barrel
+  m_EditorClassIdentifier: 
+  displayName: Barrel
+  description: Player will not lose stamina for a brief moment
+  type: 0
+  icon: {fileID: -1913616156, guid: 15a5dc3a5fc3241e2a76eda986c33e82, type: 3}
+  dropPrefab: {fileID: 5205674268225411019, guid: 07f5e6277d25649b8a8d1b95e4787f8f, type: 3}
+  maxStackAmount: 5
+  consumables:
+  - type: 0
+    value: 5
+  applyOnPickup: 1

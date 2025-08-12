@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 911eb7b248c294a909cbb31b0f6b94aa, type: 3}
+  m_Name: Item_Tree
+  m_EditorClassIdentifier: 
+  displayName: Tree trunk
+  description: Collectable resource
+  type: 0
+  icon: {fileID: 206629224, guid: 15a5dc3a5fc3241e2a76eda986c33e82, type: 3}
+  dropPrefab: {fileID: 1250499466595593623, guid: bd8f68b12e03b43b48582702906dfdf4, type: 3}
+  maxStackAmount: 99
+  consumables: []
